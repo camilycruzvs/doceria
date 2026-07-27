@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <title>Doce Encanto</title>
+</head>
+
+<body>
+    <div class="particulas">
+
+    </div>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Trabalhos</a>
+            </li>
+            <li>
+                <a href="#tabelas" class="menu-link">Tabelas</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <div id="inicio" class="cabecalho">
+            <img src="img/logo.png" alt="Foto perfil" class="foto-perfil">
+            <div class="conteudo-cabecalho">
+                <h1>Doce Encanto</h1>
+                <p class="cabecalho-subTitulo">Feito com amor para momentos especiais!</p>
+            </div>
+        </div>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre</h2>
+        <div class="sobre-conteudo">
+            <p class="sobre-paragrafo">Na Doce Encanto, cada bolo é feito com carinho e dedicação para transformar
+                momentos especiais em memórias doces. Criamos sabores únicos e personalizados para aniversários, festas
+                e celebrações, sempre com qualidade e aquele toque caseiro que encanta.</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Nossos Trabalhos</h2>
+        <div class="projetos-conteudo">
+            <div class="projetos-foto">
+                <img src="img/bolo1.png" alt="Projeto 1" class="projetos-imagem">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Clássico</h3>
+                    <p class="paragrafo-projetos">Perfeito para ocasiões sofisticadas.</p>
+                </div>
+            </div>
+
+            <div class="projetos-foto">
+                <img src="img/bolo2.jpeg" alt="Projeto 2" class="projetos-imagem">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Delicado</h3>
+                    <p class="paragrafo-projetos">Ideal para celebrar com elegância.</p>
+                </div>
+            </div>
+
+            <div class="projetos-foto">
+                <img src="img/bolo3.png" alt="Projeto 3" class="projetos-imagem">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Aniversário</h3>
+                    <p class="paragrafo-projetos">Feito para iluminar momentos especiais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabelas" class="tabelas">
+        <h2>Tabelas</h2>
+        <div class="sabores">
+            <h3>Sabores</h3>
+            <ul>
+                <li>Brigadeiro de Ninho</li>
+                <li>Brigadeiro de Chocolate</li>
+                <li>Brigadeiro de Maracujá</li>
+                <li>Brigadeiro de Oreo</li>
+                <li>Creme de Coco</li>
+                <li>Mousse Trufado de Ninho</li>
+                <li>Mousse Trufado de Chocolate</li>
+                <li>Mousse de Doce de Leite</li>
+            </ul>
+        </div>
+
+        <div class="preco">
+            <h3>Preços</h3>
+            <div class="preco-info">
+                <h5>13cm</h5>
+                <p>Serve de <br> 8 a 10 pessoas</p>
+                <h3>R$ 70,00</h3>
+            </div>
+
+            <div class="preco-info">
+                <h5>20cm</h5>
+                <p>Serve até <br> 20 pessoas</p>
+                <h3>R$ 140,00</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulos">Contatos</h2>
+        <div class="links">
+
+            <a href="https://www.linkedin.com/in/camily-cruz-a096b1401" target="_blank">
+                <i class="fab fa-instagram"></i>Instagram
+            </a>
+
+
+            <a href="https://github.com/camilycruzvs" target="_blank">📍Localização</a>
+
+        </div>
+        <form autocomplete="off" class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite o Sabor/Tamanho Desejado!"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar</button>
+        </form>
+
+    </section>
+
+    <script>
+        function enviarWhats(event) {
+            event.preventDefault()
+
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5599984683394'
+
+            const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+            const msgFormatada = encodeURIComponent(texto)
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+            window.open(url, '_blank')
+        }
+
+    </script>
+
+</body>
+
+</html>
